@@ -1,0 +1,42 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Noto Sans KR', sans-serif; background: #0f1117; color: #e2e8f0; min-height: 100vh; }
+:root { --bg: #0f1117; --surface: #181d27; --surface2: #1e2535; --border: #2a3348; --accent: #3b82f6; --accent2: #10b981; --warn: #f59e0b; --danger: #ef4444; --text: #e2e8f0; --muted: #94a3b8; --mono: 'IBM Plex Mono', monospace; }
+.app { display: flex; flex-direction: column; height: 100vh; }
+.topbar { background: var(--surface); border-bottom: 1px solid var(--border); padding: 0 24px; display: flex; align-items: center; gap: 20px; height: 56px; flex-shrink: 0; }
+.logo { font-family: var(--mono); font-size: 15px; font-weight: 500; color: var(--accent); letter-spacing: -0.5px; }
+.logo span { color: var(--muted); }
+.badge-db { font-family: var(--mono); font-size: 11px; padding: 2px 8px; border-radius: 4px; }
+.nav { display: flex; gap: 4px; margin-left: auto; }
+.nav-btn { font-size: 13px; padding: 6px 14px; background: transparent; border: none; color: var(--muted); cursor: pointer; border-radius: 6px; transition: all 0.15s; }
+.nav-btn:hover { color: var(--text); background: var(--surface2); }
+.nav-btn.active { color: var(--text); background: var(--surface2); border: 1px solid var(--border); }
+.main { display: flex; flex: 1; overflow: hidden; }
+.sidebar { width: 220px; background: var(--surface); border-right: 1px solid var(--border); padding: 16px 0; flex-shrink: 0; }
+.content { flex: 1; overflow-y: auto; padding: 24px; }
+.sidebar-section { padding: 8px 16px 4px; font-size: 10px; font-weight: 600; color: var(--muted); text-transform: uppercase; }
+.sidebar-item { display: flex; align-items: center; gap: 10px; padding: 8px 16px; cursor: pointer; font-size: 13px; color: var(--muted); }
+.sidebar-item.active { color: var(--accent); background: rgba(59,130,246,0.08); border-left: 2px solid var(--accent); }
+.sidebar-dot { width: 6px; height: 6px; border-radius: 50%; }
+.dot-green { background: var(--accent2); } .dot-yellow { background: var(--warn); } .dot-gray { background: var(--muted); }
+.stat-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 24px; }
+.stat-card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px; }
+.stat-label { font-size: 11px; color: var(--muted); margin-bottom: 8px; text-transform: uppercase; }
+.stat-num { font-family: var(--mono); font-size: 28px; font-weight: 500; }
+.stat-num.blue { color: var(--accent); } .stat-num.green { color: var(--accent2); } .stat-num.red { color: var(--danger); }
+.section-title { font-size: 13px; font-weight: 600; color: var(--muted); text-transform: uppercase; margin-bottom: 12px; }
+.table-wrap { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th { padding: 10px 14px; text-align: left; font-size: 11px; color: var(--muted); background: var(--surface2); border-bottom: 1px solid var(--border); }
+td { padding: 11px 14px; border-bottom: 1px solid var(--border); }
+.tag { padding: 2px 8px; border-radius: 4px; font-size: 11px; font-family: var(--mono); }
+.tag-active { background: rgba(16,185,129,0.15); color: #34d399; border: 1px solid rgba(16,185,129,0.3); }
+.alert { border-radius: 8px; padding: 12px 16px; margin-bottom: 12px; display: flex; gap: 12px; font-size: 13px; border: 1px solid; }
+.alert-warn { background: rgba(245,158,11,0.08); border-color: rgba(245,158,11,0.25); color: #fbbf24; }
+.alert-info { background: rgba(59,130,246,0.08); border-color: rgba(59,130,246,0.25); color: #93c5fd; }
+.alert-title { font-weight: 600; } .alert-sub { font-size: 12px; opacity: 0.7; }
+.panel { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 20px; margin-bottom: 20px; }
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.form-group label { display: block; font-size: 11px; color: var(--muted); margin-bottom: 5px; }
+.form-group input, .form-group select { width: 100%; background: var(--surface2); border: 1px solid var(--border); color: var(--text); padding: 8px; border-radius: 6px; }
+.btn { padding: 8px 16px; border-radius: 6px; font-size: 13px; font-weight: 500; cursor: pointer; border: none; }
+.btn-primary { background: var(--accent); color: white; }
